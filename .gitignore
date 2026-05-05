@@ -1,0 +1,25 @@
+# Configuración de PyCharm (personal de tu máquina, no del proyecto)
+.idea/
+*.iml
+
+# Python — bytecode y caches
+__pycache__/
+*.pyc
+*.pyo
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Secretos — NUNCA commit
+.env
+*.key
+*.pem
+*.pfx
+secrets.json
+config.local.*
